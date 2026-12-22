@@ -1,0 +1,7 @@
+Kernel Information
+
+Operating System: To be collected
+Kernel Version: To be collected
+System Architecture: To be collected
+
+Note: Actual system details will be added after environment analysis.
