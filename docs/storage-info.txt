@@ -1,0 +1,8 @@
+Storage Information
+
+Total Disk Space: To be collected
+Used Disk Space: To be collected
+Available Disk Space: To be collected
+File System: To be identified
+
+Note: Actual storage details will be added after system analysis.
